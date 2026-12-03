@@ -34,7 +34,6 @@
   <section id="home" class="wrapper style2">
     <header class="inner">
       <h2><b>Welcome to the SPRING Workshop</b></h2>
-      <p>This is the second edition of the <a href="https://pis147879.github.io/SPRING2026/">SPRING Workshop</a>.</p>
       <p>Most symmetric primitives have been designed over binary fields to maximize efficiency on classical computing platforms—such as desktops, servers, and smart cards—that naturally operate on bits. The two most widely used and well-known symmetric cryptographic algorithms, the Advanced Encryption Standard (AES) and Keccak/SHA-3, are indeed defined over binary fields to support efficient software and hardware implementations.</p>
 
       <p>Recently, symmetric cryptography has found new applications due to the emergence of novel and more complex (e.g., distributed) computing environments, including Multi-Party Computation (MPC), Zero-Knowledge (ZK), and Homomorphic Encryption (HE). These applications require dedicated symmetric primitives that minimize the number of field non-linear operations (multiplications) in their natural algorithmic descriptions. Moreover, unlike traditional symmetric primitives such as AES and Keccak/SHA-3, these new MPC-, HE-, and ZK-friendly primitives usually operate over prime fields F<sub>p</sub> and integer rings Z<sub>q</sub>.</p>
@@ -42,6 +41,14 @@
       <p>Research into symmetric primitives over F<sub>p</sub> and Z<sub>q</sub> that minimize multiplicative complexity while providing adequate security offers an opportunity to explore and evaluate innovative design strategies that would not be competitive in the traditional symmetric cryptography setting. At the same time, new design paradigms require new cryptanalytic techniques. These arithmetization-oriented symmetric schemes are often vulnerable to algebraic attacks, as recently shown in the literature. Such attacks exploit weaknesses in the algebraic description of a cipher and have so far received only marginal attention from the symmetric cryptographic community, since they are less relevant to traditional symmetric primitives such as AES and Keccak/SHA-3.</p>
 
       <p>The goal of the SPRING workshop is to discuss the current status of these arithmetization-oriented symmetric primitives over F<sub>p</sub> and Z<sub>q</sub>, with particular attention to their design strategies and security. We also aim to provide an overview of potential future applications that may require such symmetric schemes.</p>
+      <p>The scope of the workshop includes, but is not limited to:</p>
+      <ul>
+        <li>Design of symmetric-key primitives over prime fields and integer rings for applications such as Multi-Party Computation (MPC), Homomorphic Encryption (HE), Zero-Knowledge (ZK), and Format-Preserving Encryption (FPE).</li>
+        <li>New or improved cryptanalysis techniques.</li>
+        <li>Implementation of symmetric-key primitives over prime fields and integer rings.</li>
+        <li>Invited talks and discussion sessions.</li>
+      </ul>
+      <p>This is the second edition of the <a href="https://pis147879.github.io/SPRING2026/">SPRING Workshop</a>.</p>
       <p>Organised by</p>
       <ul>
         <li><a href="https://lorenzo3grassi.github.io/index.html"><b>Lorenzo Grassi</b></a> (<a href="https://www.tue.nl/en/">Eindhoven University of Technology</a>, the Netherlands) and</li>
@@ -56,14 +63,65 @@
       <div class="notice" role="status">The programme is currently being prepared and will be published soon.</div>
       <p>The official <a href="https://eurocrypt.iacr.org/2027/callforaffiliated.php">Eurocrypt 2027 call for affiliated events</a> schedules affiliated events in Eindhoven on 10 and 11 April 2027. The exact room details will be announced by the local organizers.</p>
       <p>Details of invited talks, discussion sessions, and lightning presentations will appear here as soon as the programme is finalized.</p>
+      <p><u><i>Important:</i></u> Willing participants have the opportunity to present topics of interest to them during the last session (lightning presentations - 5/10 minutes maximum). Please, contact the organizers <i>in advance</i> if you are interested.</p>
     </div>
   </section>
 
   <section id="speakers" class="wrapper">
     <div class="inner">
       <h2><b>Invited Speakers</b></h2>
-      <div class="notice" role="status">Invited speakers have not been selected yet.</div>
-      <p>This section will be updated with speaker names, affiliations, talk titles, abstracts, and slides.</p>
+      <div class="notice" role="note"><strong>Notice:</strong> This is a tentative list of invited speakers. The list, talk titles, and abstracts may be updated as details are confirmed.</div>
+      <p>Selected recent publications related to the workshop topics are listed below.</p>
+      <ul>
+        <li>
+          <a href="https://sites.google.com/view/elenaandreeva"><b>Elena Andreeva</b></a> (<a href="https://secpriv.tuwien.ac.at/">TU Wien</a>, Austria)
+          <ul class="speaker-publications">
+            <li><a href="https://sites.google.com/view/elenaandreeva/publications">Boosting Efficiency and Security in Arithmetization-Oriented Hashing for Zero-Knowledge Proof Systems</a> (2026)</li>
+            <li><a href="https://opencryptology.org/2026/1562">Power Analysis and Countermeasures on the MiMC Block Cipher</a> (2026)</li>
+            <li><a href="https://eprint.iacr.org/2024/047">On Efficient and Secure Compression Functions for Arithmetization-Oriented Hashing</a> (2024)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://who.paris.inria.fr/Augustin.Bariant/"><b>Augustin Bariant</b></a> (<a href="https://cyber.gouv.fr/">ANSSI</a>, France)
+          <ul class="speaker-publications">
+            <li><a href="https://opencryptology.org/2026/1281">Resultants Meet Resultant: Improving CICO-1 and CICO-2 Attacks on ZK-Friendly Permutations</a> (2026)</li>
+            <li><a href="https://opencryptology.org/2026/150">Claiming Bounties on Small-Scale Poseidon and Poseidon2 Instances Using Resultant-Based Algebraic Attacks</a> (2026)</li>
+            <li><a href="https://eprint.iacr.org/2025/259">Improved Resultant Attack against Arithmetization-Oriented Primitives</a> (2025)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://www.thorbenmoos.de/"><b>Thorben Moos</b></a> (<a href="https://uclouvain.be/en">UCLouvain</a>, Belgium)
+          <ul class="speaker-publications">
+            <li><a href="https://opencryptology.org/2026/1129">pSquare-hash: A Family of Tweakable Hash Functions for Physically Secure PQ Signatures</a> (2026)</li>
+            <li><a href="https://eprint.iacr.org/2026/809">Formal Verification, Integration and Physical Evaluation of Prime-Field Masking on Silicon</a> (2026)</li>
+            <li><a href="https://eprint.iacr.org/2025/519">mid-pSquare: Leveraging the Strong Side-Channel Security of Prime-Field Masking in Software</a> (2025)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=v_ptoFwAAAAJ&amp;hl=en"><b>Morten Øygarden</b></a> (<a href="https://www4.uib.no/en">University of Bergen</a>, Norway)
+          <ul class="speaker-publications">
+            <li><a href="https://opencryptology.org/2026/1104">The ABC of Symmetric Primitives over Integer Rings: Milk Before Meat</a> (2026)</li>
+            <li><a href="https://eprint.iacr.org/2025/259">Improved Resultant Attack against Arithmetization-Oriented Primitives</a> (2025)</li>
+            <li><a href="https://opencryptology.org/2025/2040">The Algebraic CheapLunch: Extending FreeLunch Attacks on Arithmetization-Oriented Primitives Beyond CICO-1</a> (2025)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://who.paris.inria.fr/Leo.Perrin/"><b>Léo Perrin</b></a> (<a href="https://www.inria.fr/en">Inria</a>, France)
+          <ul class="speaker-publications">
+            <li><a href="https://doi.org/10.1007/s10623-026-01875-1">The XHash Family for ZK-Friendly Hash Functions</a> (2026)</li>
+            <li><a href="https://doi.org/10.46586/tosc.v2025.i2.87-123">On the Security of Split-and-Lookup-Based ZK-Friendly Primitives</a> (2025)</li>
+            <li><a href="https://opencryptology.org/2025/1920">ALFOMs and the Moirai: Quantifying the Performance/Security Tradeoff for ZK-Friendly Hash Functions</a> (2025)</li>
+          </ul>
+        </li>
+        <li>
+          <a href="https://www.intothesymmetry.com/"><b>Antonio Sanso</b></a> (<a href="https://ethereum.org/">Ethereum Foundation</a>)
+          <ul class="speaker-publications">
+            <li><a href="https://opencryptology.org/2026/1254">Top Gun: Degree Annihilation Attacks on Poseidon</a> (2026)</li>
+            <li><a href="https://opencryptology.org/2025/1916">Graeffe-Based Attacks on Poseidon and NTT Lower Bounds</a> (2025)</li>
+            <li><a href="https://opencryptology.org/2025/937">Attacking Poseidon via Graeffe-Based Root-Finding over NTT-Friendly Fields</a> (2025)</li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -73,7 +131,7 @@
       This workshop receives funding from:
       <ul>
         <li>the ERC StG SYMPZON (grant agreement 101160608), and</li>
-        <li>the Cryptography and Cybersecurity Laboratory, Roma Tre University.</li>
+        <li>the <a href="https://logica.uniroma3.it/crypto">Cryptography and Cybersecurity Laboratory</a>, Roma Tre University.</li>
       </ul>
     </div>
   </section>

@@ -39,6 +39,16 @@
   margin: 0 0 1.5em;
 }
 
+#speakers .speaker-publications {
+  list-style: disc;
+  margin: 0.5em 0 1.5em 1.5em;
+}
+
+#speakers .speaker-publications li {
+  margin-bottom: 0.35em;
+  padding-left: 0.25em;
+}
+
 .sponsors {
   display: flex;
   align-items: center;
