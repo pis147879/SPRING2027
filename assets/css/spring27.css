@@ -1,0 +1,68 @@
+:root {
+  --spring-apricot: #d98670;
+  --spring-apricot-dark: #bd5f54;
+  --spring-ink: #6f4a49;
+}
+
+#header {
+  background-color: var(--spring-apricot);
+  background-image: url("images/pattern-size2.svg");
+  color: rgba(255, 255, 255, 0.92);
+}
+
+#header p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+#header .image {
+  box-shadow: 0 0 0 4px var(--spring-apricot), 0 0 0 5px rgba(255, 255, 255, 0.3);
+}
+
+#header a,
+#header a:hover {
+  color: #fff;
+}
+
+.wrapper.style2 a:hover,
+#footer a:hover {
+  color: var(--spring-apricot-dark);
+}
+
+.notice {
+  border: 2px solid #d78372;
+  background: #fff1ed;
+  color: var(--spring-ink);
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  padding: 1em 1.25em;
+  margin: 0 0 1.5em;
+}
+
+.sponsors {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.sponsors a {
+  border-bottom: 0;
+}
+
+.sponsors img {
+  max-height: 5rem;
+  width: auto;
+}
+
+@media screen and (max-width: 736px) {
+  .sponsors {
+    gap: 1.25rem;
+  }
+
+  .sponsors img {
+    max-height: 4rem;
+  }
+}
